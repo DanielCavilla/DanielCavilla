@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Daniel!
 
-I'm a **Junior Computational Linguist** with a Double Degree in Hispanic Philology and Linguistics and Applied Languages from the **University of Cádiz (UCA)**, and an **Interuniversity Master's Degree in Linguistics and Technologies**, specializing in **Computational Linguistics and Natural Language Processing**, jointly offered by the **Complutense University of Madrid (UCM)** and the **Technical University of Madrid (UPM)**.
+I'm a **Junior Computational Linguist** with a Double Degree in Hispanic Philology and Linguistics and Applied Languages from the University of Cádiz (UCA), and a Master's Degree in Linguistics and Technologies (**Computational Linguistics and NLP Specialization**), jointly offered by the Complutense University of Madrid (UCM) and the Technical University of Madrid (UPM).
 
 **💼 I'm currently working as Computational Linguistics Research Technician** at the Institute of Applied Linguistics (ILA-UCA).
 
