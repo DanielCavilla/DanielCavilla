@@ -12,7 +12,7 @@ I'm a **Computational Linguist** with a background in Hispanic Philology and Lin
 
 My main interests lie at the intersection of **Computational Linguistics, Natural Language Processing and Artificial Intelligence**.
 
-I enjoy combining my background in linguistics with programming and machine learning to develop practical solutions to language-related challenges.
+I enjoy combining my background in linguistics with programming to develop practical solutions to language-related challenges.
 
 ---
 
