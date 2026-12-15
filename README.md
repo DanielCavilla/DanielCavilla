@@ -29,3 +29,5 @@ Most of my projects involve Python and computational approaches to language, par
 - **Machine Learning & Deep Learning:** neural networks, sequence modelling and representation learning.
 - **Speech Technologies:** Text-to-Speech (TTS), speech datasets and acoustic analysis.
 - **Linguistic Data Processing:** corpus construction, annotation and linguistic resource development.
+
+  ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/DanielCavilla/DanielCavilla)
